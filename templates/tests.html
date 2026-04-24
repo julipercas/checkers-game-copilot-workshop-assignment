@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkers - Tests</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: #1a1a2e;
+            color: #eee;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        h1 {
+            margin-bottom: 10px;
+            color: #fff;
+        }
+        
+        #test-summary {
+            font-size: 1.2em;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            background: #2d2d44;
+        }
+        
+        #test-summary.passed {
+            background: #1e4620;
+            border-left: 4px solid #4caf50;
+        }
+        
+        #test-summary.failed {
+            background: #4a1e1e;
+            border-left: 4px solid #f44336;
+        }
+        
+        #test-results {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        
+        .test-result {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            padding: 12px 15px;
+            border-radius: 6px;
+            background: #2d2d44;
+        }
+        
+        .test-result.passed {
+            border-left: 3px solid #4caf50;
+        }
+        
+        .test-result.failed {
+            border-left: 3px solid #f44336;
+        }
+        
+        .test-result .status {
+            font-size: 1.2em;
+            flex-shrink: 0;
+        }
+        
+        .test-result.passed .status {
+            color: #4caf50;
+        }
+        
+        .test-result.failed .status {
+            color: #f44336;
+        }
+        
+        .test-result .name {
+            flex-grow: 1;
+            font-weight: 500;
+        }
+        
+        .test-result .error {
+            display: block;
+            width: 100%;
+            margin-top: 8px;
+            padding: 10px;
+            background: rgba(244, 67, 54, 0.1);
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9em;
+            color: #ff8a80;
+            word-break: break-word;
+        }
+        
+        .section-header {
+            margin: 30px 0 15px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #444;
+            color: #aaa;
+            font-size: 0.9em;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        /* Hidden board for UI tests */
+        #board {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <h1>Checkers Test Suite</h1>
+    
+    <div id="test-summary">Running tests...</div>
+    
+    <div id="test-results"></div>
+    
+    <!-- Hidden board element for UI tests -->
+    <div id="board"></div>
+    
+    <!-- Load all application scripts -->
+    <script src="/static/js/api.js"></script>
+    <script src="/static/js/ui.js"></script>
+    <script src="/static/js/game.js"></script>
+    
+    <!-- Load and run tests -->
+    <script src="/static/js/tests.js"></script>
+</body>
+</html>

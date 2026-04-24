@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkers</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Checkers</h1>
+        </header>
+        
+        <main class="game-layout">
+            <!-- Game Board -->
+            <div class="board-container">
+                <div id="board" class="board"></div>
+            </div>
+            
+            <!-- Game Info Panel -->
+            <aside class="info-panel">
+                <div class="turn-indicator">
+                    <h2>Current Turn</h2>
+                    <div class="turn-display">
+                        <span id="current-turn" class="black">Black</span>
+                    </div>
+                </div>
+                
+                <div class="piece-counts">
+                    <h3>Pieces</h3>
+                    <div class="count-row">
+                        <span class="piece-icon black"></span>
+                        <span>Black: <span id="black-count">12</span></span>
+                    </div>
+                    <div class="count-row">
+                        <span class="piece-icon white"></span>
+                        <span>White: <span id="white-count">12</span></span>
+                    </div>
+                </div>
+                
+                <div class="actions">
+                    <button id="new-game-btn" class="btn">New Game</button>
+                </div>
+                
+                <div id="game-message" class="game-message"></div>
+            </aside>
+        </main>
+    </div>
+    
+    <script src="/static/js/api.js"></script>
+    <script src="/static/js/ui.js"></script>
+    <script src="/static/js/game.js"></script>
+</body>
+</html>
